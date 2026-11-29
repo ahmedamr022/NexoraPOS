@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+
+# Whitelist documentation and assets
+!README.md
+!.gitignore
+!assets/
+!assets/nexora-preview.jpg
